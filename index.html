@@ -24,152 +24,99 @@ header {
   position: fixed;
   top: 0;
   width: 100%;
-  padding: 18px 8%;
+  padding: 15px 5%;
   display: flex;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
-  background: rgba(11, 16, 32, 0.85);
-  backdrop-filter: blur(14px);
+  gap: 10px;
+  background: rgba(11, 16, 32, 0.92);
+  backdrop-filter: blur(12px);
   z-index: 100;
   border-bottom: 1px solid #252d48;
-  animation: slideDown 0.8s ease;
 }
 
 .logo {
   font-size: 24px;
   font-weight: bold;
   color: #a78bfa;
-  text-shadow: 0 0 15px rgba(167, 139, 250, 0.5);
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
 }
 
 nav a {
   color: white;
   text-decoration: none;
-  margin-left: 16px;
-  font-size: 14px;
-  position: relative;
-  transition: color 0.3s;
-}
-
-nav a::after {
-  content: '';
-  position: absolute;
-  width: 0;
-  height: 2px;
-  bottom: -4px;
-  left: 0;
-  background-color: #a78bfa;
-  transition: width 0.3s ease;
+  font-size: 13px;
 }
 
 nav a:hover {
   color: #a78bfa;
 }
 
-nav a:hover::after {
-  width: 100%;
-}
-
-/* Animated Hero Section */
 .hero {
-  min-height: 100vh;
+  min-height: 90vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 120px 20px 60px;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero::before {
-  content: '';
-  position: absolute;
-  width: 450px;
-  height: 450px;
-  background: radial-gradient(circle, rgba(139, 92, 246, 0.35), transparent 70%);
-  top: 15%;
-  animation: floatGlow 6s infinite alternate ease-in-out;
-  z-index: -1;
+  padding: 130px 20px 50px;
+  background: radial-gradient(circle at top, #34245e, transparent 60%), #0b1020;
 }
 
 .hero h1 {
-  font-size: clamp(38px, 8vw, 72px);
+  font-size: clamp(38px, 8vw, 68px);
   margin-bottom: 15px;
-  animation: zoomIn 1s ease;
 }
 
 .hero h1 span {
   background: linear-gradient(90deg, #a78bfa, #f472b6, #818cf8);
-  background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: gradientText 4s linear infinite;
 }
 
-.typing-text {
+.subtitle {
   color: #c4c9dc;
-  font-size: 19px;
-  min-height: 30px;
-  font-weight: 500;
-}
-
-.cursor {
-  display: inline-block;
-  width: 2px;
-  background-color: #a78bfa;
-  animation: blink 0.8s infinite;
+  font-size: 17px;
+  max-width: 600px;
+  line-height: 1.6;
 }
 
 .tag {
   color: #c4b5fd;
   border: 1px solid #8b5cf6;
-  padding: 8px 20px;
+  padding: 8px 18px;
   border-radius: 30px;
-  margin-bottom: 22px;
-  background: rgba(139, 92, 246, 0.1);
+  margin-bottom: 20px;
+  background: rgba(139, 92, 246, 0.12);
   animation: floatBadge 3s infinite ease-in-out;
 }
 
 .btn {
   display: inline-block;
-  margin-top: 30px;
-  padding: 14px 28px;
+  margin-top: 25px;
+  padding: 13px 26px;
   border-radius: 30px;
   background: linear-gradient(135deg, #8b5cf6, #6d28d9);
   color: white;
   text-decoration: none;
   font-weight: 600;
-  box-shadow: 0 4px 20px rgba(139, 92, 246, 0.4);
-  transition: transform 0.3s, box-shadow 0.3s;
-}
-
-.btn:hover {
-  transform: translateY(-5px) scale(1.03);
-  box-shadow: 0 8px 30px rgba(139, 92, 246, 0.7);
+  box-shadow: 0 4px 20px rgba(139, 92, 246, 0.45);
 }
 
 section {
-  padding: 90px 8%;
-}
-
-/* Scroll Reveal Animation Class */
-.reveal {
-  opacity: 0;
-  transform: translateY(40px);
-  transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.reveal.active {
-  opacity: 1;
-  transform: translateY(0);
+  padding: 70px 6%;
 }
 
 .section-title {
   text-align: center;
-  font-size: 35px;
-  margin-bottom: 40px;
+  font-size: 32px;
+  margin-bottom: 35px;
   color: #c4b5fd;
 }
 
@@ -177,63 +124,55 @@ section {
   max-width: 850px;
   margin: auto;
   text-align: center;
-  line-height: 1.9;
+  line-height: 1.8;
   color: #d4d8e8;
-  font-size: 17px;
-  background: rgba(23, 31, 54, 0.6);
-  padding: 30px;
-  border-radius: 20px;
+  font-size: 16px;
+  background: #171f36;
+  padding: 25px;
+  border-radius: 18px;
   border: 1px solid #303b5c;
 }
 
 .cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
+  gap: 20px;
 }
 
 .card {
   background: #171f36;
   border: 1px solid #303b5c;
   border-radius: 18px;
-  padding: 25px;
-  transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
-}
-
-.card:hover {
-  transform: translateY(-10px);
-  border-color: #a78bfa;
-  box-shadow: 0 12px 35px rgba(139, 92, 246, 0.28);
+  padding: 22px;
 }
 
 .card h3 {
   color: #c4b5fd;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .card p {
   color: #c4c9dc;
-  line-height: 1.7;
+  line-height: 1.6;
 }
 
-/* Live Radar Animation Widget */
 .radar-box {
   display: flex;
   align-items: center;
-  gap: 25px;
+  justify-content: center;
+  gap: 22px;
   flex-wrap: wrap;
 }
 
 .radar-circle {
-  width: 110px;
-  height: 110px;
+  width: 100px;
+  height: 100px;
   border-radius: 50%;
   border: 2px solid #10b981;
-  background: radial-gradient(circle, rgba(16, 185, 129, 0.2) 0%, rgba(6, 78, 59, 0.4) 100%);
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.2), rgba(6, 78, 59, 0.4));
   position: relative;
   overflow: hidden;
   flex-shrink: 0;
-  box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
 }
 
 .radar-circle::before {
@@ -243,20 +182,9 @@ section {
   left: 50%;
   width: 50%;
   height: 50%;
-  background: linear-gradient(45deg, rgba(16, 185, 129, 0.8), transparent);
+  background: linear-gradient(45deg, rgba(16, 185, 129, 0.85), transparent);
   transform-origin: 0 0;
   animation: radarSweep 2.5s linear infinite;
-}
-
-.radar-dot {
-  position: absolute;
-  width: 8px;
-  height: 8px;
-  background: #34d399;
-  border-radius: 50%;
-  top: 28%;
-  left: 65%;
-  animation: blip 2.5s infinite;
 }
 
 .status-badge {
@@ -272,8 +200,8 @@ section {
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
 }
 
 .gallery-item {
@@ -281,36 +209,22 @@ section {
   border-radius: 15px;
   overflow: hidden;
   border: 1px solid #303b5c;
-  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
   cursor: pointer;
-}
-
-.gallery-item:hover {
-  transform: translateY(-6px) scale(1.03);
-  border-color: #a78bfa;
-  box-shadow: 0 10px 25px rgba(139, 92, 246, 0.3);
 }
 
 .gallery-item img {
   width: 100%;
-  height: 230px;
+  height: 220px;
   object-fit: cover;
   display: block;
-  background: #252d48;
-  transition: transform 0.5s ease;
-}
-
-.gallery-item:hover img {
-  transform: scale(1.08);
 }
 
 .gallery-item p {
-  padding: 13px;
+  padding: 12px;
   text-align: center;
   color: #d4d8e8;
 }
 
-/* Fullscreen Lightbox Modal */
 .lightbox {
   display: none;
   position: fixed;
@@ -324,38 +238,34 @@ section {
   align-items: center;
   flex-direction: column;
   padding: 20px;
-  animation: fadeIn 0.3s ease;
 }
 
 .lightbox img {
   max-width: 92%;
-  max-height: 82vh;
+  max-height: 80vh;
   border-radius: 12px;
   border: 2px solid #8b5cf6;
-  box-shadow: 0 0 30px rgba(139, 92, 246, 0.6);
-  animation: zoomIn 0.3s ease;
 }
 
 .lightbox-caption {
   color: #e5e7eb;
-  margin-top: 15px;
-  font-size: 18px;
+  margin-top: 12px;
+  font-size: 17px;
 }
 
 .close-btn {
   position: absolute;
-  top: 20px;
-  right: 30px;
+  top: 15px;
+  right: 25px;
   color: #ffffff;
   font-size: 40px;
-  font-weight: bold;
   cursor: pointer;
 }
 
 .contact {
   text-align: center;
   background: #11182b;
-  line-height: 2.2;
+  line-height: 2.1;
 }
 
 .contact a {
@@ -365,15 +275,9 @@ section {
 
 footer {
   text-align: center;
-  padding: 25px;
+  padding: 22px;
   color: #aab1c8;
   border-top: 1px solid #252d48;
-}
-
-/* Keyframe Animations */
-@keyframes floatGlow {
-  0% { transform: translate(-30px, -20px) scale(1); }
-  100% { transform: translate(30px, 20px) scale(1.15); }
 }
 
 @keyframes floatBadge {
@@ -381,67 +285,9 @@ footer {
   50% { transform: translateY(-6px); }
 }
 
-@keyframes gradientText {
-  to { background-position: 200% center; }
-}
-
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
-}
-
 @keyframes radarSweep {
   from { transform: rotate(0deg); }
   to { transform: rotate(360deg); }
-}
-
-@keyframes blip {
-  0%, 60%, 100% { opacity: 0; transform: scale(0.5); }
-  75% { opacity: 1; transform: scale(1.4); }
-}
-
-@keyframes zoomIn {
-  from { opacity: 0; transform: scale(0.9); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes slideDown {
-  from { transform: translateY(-100%); }
-  to { transform: translateY(0); }
-}
-
-@media(max-width: 700px) {
-  header {
-    padding: 15px 5%;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 10px;
-  }
-
-  nav a {
-    margin: 0;
-    font-size: 12px;
-  }
-
-  section {
-    padding: 75px 6%;
-  }
-
-  .radar-box {
-    justify-content: center;
-    text-align: center;
-  }
 }
 </style>
 </head>
@@ -464,25 +310,20 @@ footer {
 <section class="hero" id="home">
   <div class="tag">✨ WELCOME TO MY CREATIVE WORLD</div>
   <h1>Hi, I'm <span>Tejashri</span></h1>
-  <div class="typing-text"><span id="typed"></span><span class="cursor">&nbsp;</span></div>
+  <p class="subtitle">Computer Science Engineering Student | Artist | Photographer | Dreamer</p>
   <a href="#about" class="btn">Explore My Portfolio ↓</a>
 </section>
 
-<section id="about" class="reveal">
+<section id="about">
   <h2 class="section-title">About Me</h2>
   <div class="about">
     <p>
-      Hello! I am Tejashri Tatyasaheb Patil, a Computer Science
-      Engineering student at TKIET, Warananagar.
-      I love exploring the world through creativity, art and technology.
-      Sketching, painting, photography and travelling are some of
-      my favourite interests.
-      I believe every new skill is an opportunity to grow.
+      Hello! I am Tejashri Tatyasaheb Patil, a Computer Science Engineering student at TKIET, Warananagar. I love exploring the world through creativity, art and technology. Sketching, painting, photography and travelling are some of my favourite interests. I believe every new skill is an opportunity to grow.
     </p>
   </div>
 </section>
 
-<section id="education" class="reveal">
+<section id="education">
   <h2 class="section-title">My Education</h2>
   <div class="cards">
     <div class="card">
@@ -490,19 +331,16 @@ footer {
       <p>97.60%</p>
       <p>Hon. Babanraoji Shinde Vidyalaya, Akole Khurd</p>
     </div>
-
     <div class="card">
       <h3>HSC</h3>
       <p>74.67%</p>
       <p>Science Stream</p>
     </div>
-
     <div class="card">
       <h3>MHT-CET</h3>
       <p>87.49 Percentile</p>
       <p>PCM Group</p>
     </div>
-
     <div class="card">
       <h3>Currently Studying</h3>
       <p>Computer Science Engineering</p>
@@ -511,8 +349,44 @@ footer {
   </div>
 </section>
 
-<section id="projects" class="reveal">
+<section id="projects">
   <h2 class="section-title">My Projects 🚀</h2>
   <div class="cards" style="max-width: 800px; margin: auto;">
+    <div class="card radar-box">
+      <div class="radar-circle"></div>
+      <div style="flex: 1;">
+        <span class="status-badge">In Progress ⚙️</span>
+        <h3>Ultrasonic Radar System</h3>
+        <p>Currently building an active Radar detection system capable of scanning surroundings, detecting nearby objects, and measuring their distance and angle in real time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sketches">
+  <h2 class="section-title">My Sketches ✏️</h2>
+  <div class="gallery">
+    <div class="gallery-item" onclick="openLightbox('sketch-01.webp', 'Sketch 01')"><img src="sketch-01.webp" alt="Sketch 1"><p>Sketch 01</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-02.webp', 'Sketch 02')"><img src="sketch-02.webp" alt="Sketch 2"><p>Sketch 02</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-03.webp', 'Sketch 3')"><img src="sketch-03.webp" alt="Sketch 3"><p>Sketch 03</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-04.webp', 'Sketch 4')"><img src="sketch-04.webp" alt="Sketch 4"><p>Sketch 04</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-05.webp', 'Sketch 5')"><img src="sketch-05.webp" alt="Sketch 5"><p>Sketch 05</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-06.webp', 'Sketch 6')"><img src="sketch-06.webp" alt="Sketch 6"><p>Sketch 06</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-07.webp', 'Sketch 7')"><img src="sketch-07.webp" alt="Sketch 7"><p>Sketch 07</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-08.webp', 'Sketch 8')"><img src="sketch-08.webp" alt="Sketch 8"><p>Sketch 08</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-09.webp', 'Sketch 9')"><img src="sketch-09.webp" alt="Sketch 9"><p>Sketch 09</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-10.webp', 'Sketch 10')"><img src="sketch-10.webp" alt="Sketch 10"><p>Sketch 10</p></div>
+    <div class="gallery-item" onclick="openLightbox('sketch-11.jpg', 'Sketch 11')"><img src="sketch-11.jpg" alt="Sketch 11"><p>Sketch 11</p></div>
+  </div>
+</section>
+
+<section id="photography">
+  <h2 class="section-title">My Photography 📸</h2>
+  <div class="gallery">
+    <div class="gallery-item" onclick="openLightbox('photo-01.webp', 'Photography 01')"><img src="photo-01.webp" alt="Photo 1"><p>Photography 01</p></div>
+    <div class="gallery-item" onclick="openLightbox('photo-02.webp', 'Photography 02')"><img src="photo-02.webp" alt="Photo 2"><p>Photography 02</p></div>
+    <div class="gallery-item" onclick="openLightbox('photo-03.webp', 'Photography 03')"><img src="photo-03.webp" alt="Photo 3"><p>Photography 03</p></div>
+    <div class="gallery-item" onclick="openLightbox('photo-04.webp', 'Photography 04')"><img src="photo-04.webp" alt="Photo 4"><p>Photography 04</p></div>
+    <div class="gallery-item" onclick="openLightbox('photo-05.webp', 'Photography 05')"><img src="photo-05.webp" alt="Photo 5"><p>Photography 05</p></div>
 
     
