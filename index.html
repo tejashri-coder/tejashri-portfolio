@@ -3,130 +3,134 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tejashri | Creative Portfolio</title>
+<title>Tejashri Patil | UI/UX & Engineering Portfolio</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:'Segoe UI',sans-serif;background:#0b1020;color:#fff;overflow-x:hidden}
-header{position:fixed;top:0;width:100%;padding:14px 5%;display:flex;flex-direction:column;align-items:center;gap:8px;background:rgba(11,16,32,.92);backdrop-filter:blur(10px);z-index:100;border-bottom:1px solid #252d48}
-.logo{font-size:23px;font-weight:bold;color:#a78bfa}
-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-nav a{color:#fff;text-decoration:none;font-size:13px}
-nav a:hover{color:#a78bfa}
-.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 20px 40px;background:radial-gradient(circle at top,#34245e,transparent 60%),#0b1020}
-.hero h1{font-size:clamp(36px,8vw,65px);margin-bottom:12px}
-.hero h1 span{background:linear-gradient(90deg,#a78bfa,#f472b6,#818cf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.tag{color:#c4b5fd;border:1px solid #8b5cf6;padding:7px 16px;border-radius:30px;margin-bottom:18px;background:rgba(139,92,246,.12);animation:float 3s infinite ease-in-out}
-.btn{display:inline-block;margin-top:20px;padding:12px 24px;border-radius:30px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;text-decoration:none;font-weight:600}
-section{padding:65px 6%}
-.title{text-align:center;font-size:30px;margin-bottom:30px;color:#c4b5fd}
-.box{max-width:850px;margin:auto;text-align:center;line-height:1.8;color:#d4d8e8;background:#171f36;padding:24px;border-radius:18px;border:1px solid #303b5c}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.card{background:#171f36;border:1px solid #303b5c;border-radius:16px;padding:20px;transition:.3s}
-.card:hover{transform:translateY(-6px);border-color:#a78bfa}
-.card h3{color:#c4b5fd;margin-bottom:8px}
-.card p{color:#c4c9dc;line-height:1.6}
-.radar-box{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
-.radar{width:95px;height:95px;border-radius:50%;border:2px solid #10b981;background:radial-gradient(circle,rgba(16,185,129,.2),rgba(6,78,59,.4));position:relative;overflow:hidden;flex-shrink:0}
-.radar::before{content:'';position:absolute;top:50%;left:50%;width:50%;height:50%;background:linear-gradient(45deg,rgba(16,185,129,.85),transparent);transform-origin:0 0;animation:sweep 2.5s linear infinite}
-.badge{display:inline-block;background:rgba(16,185,129,.15);color:#34d399;border:1px solid #10b981;padding:3px 10px;border-radius:20px;font-size:12px;margin-bottom:8px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px}
-.item{background:#171f36;border-radius:14px;overflow:hidden;border:1px solid #303b5c;cursor:pointer;transition:.3s}
-.item:hover{transform:scale(1.03);border-color:#a78bfa}
-.item img{width:100%;height:200px;object-fit:cover;display:block}
-.item p{padding:10px;text-align:center;color:#d4d8e8;font-size:14px}
-.modal{display:none;position:fixed;z-index:999;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.92);justify-content:center;align-items:center;flex-direction:column;padding:15px}
-.modal img{max-width:94%;max-height:80vh;border-radius:10px;border:2px solid #8b5cf6}
-.modal span{position:absolute;top:15px;right:25px;color:#fff;font-size:38px;cursor:pointer}
-.contact{text-align:center;background:#11182b;line-height:2.1}
-.contact a{color:#c4b5fd;text-decoration:none;font-weight:bold}
-footer{text-align:center;padding:20px;color:#aab1c8;border-top:1px solid #252d48;font-size:14px}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
-@keyframes sweep{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+body{font-family:'Segoe UI',system-ui,sans-serif;background:#09090b;color:#f4f4f5;line-height:1.6}
+header{position:fixed;top:0;width:100%;padding:14px 6%;display:flex;justify-content:space-between;align-items:center;background:rgba(9,9,11,.85);backdrop-filter:blur(14px);border-bottom:1px solid #27272a;z-index:100}
+.logo{font-weight:800;font-size:20px;letter-spacing:-.5px;color:#fff}
+.logo span{color:#a855f7}
+nav{display:flex;gap:14px;flex-wrap:wrap}
+nav a{color:#a1a1aa;text-decoration:none;font-size:13px;font-weight:500;transition:.2s}
+nav a:hover{color:#fff}
+.container{max-width:1050px;margin:auto;padding:100px 20px 50px}
+.hero{text-align:left;padding:40px 0 50px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#18181b;border:1px solid #27272a;padding:6px 14px;border-radius:99px;font-size:12px;color:#d8b4fe;margin-bottom:20px}
+.dot{width:8px;height:8px;background:#22c55e;border-radius:50%;box-shadow:0 0 8px #22c55e}
+.hero h1{font-size:clamp(34px,7vw,62px);font-weight:800;line-height:1.1;letter-spacing:-1.5px;margin-bottom:16px}
+.hero h1 span{background:linear-gradient(90deg,#c084fc,#ec4899);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#a1a1aa;font-size:17px;max-width:620px;margin-bottom:26px}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:12px;font-size:14px;font-weight:600;text-decoration:none;transition:.2s}
+.btn-primary{background:#fff;color:#09090b}
+.btn-primary:hover{background:#e4e4e7}
+.btn-secondary{background:#18181b;color:#fff;border:1px solid #27272a}
+.btn-secondary:hover{border-color:#a855f7}
+.sec-label{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:#a855f7;font-weight:700;margin:50px 0 16px}
+/* Bento Grid Layout */
+.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.b-card{background:#121215;border:1px solid #27272a;border-radius:20px;padding:24px;transition:.3s}
+.b-card:hover{border-color:#52525b;transform:translateY(-3px)}
+.b-card h3{font-size:18px;margin-bottom:8px;color:#fff}
+.b-card p{color:#a1a1aa;font-size:14px}
+.stat{font-size:28px;font-weight:800;color:#c084fc;margin:6px 0}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.skill{background:#1f1f23;border:1px solid #3f3f46;padding:5px 12px;border-radius:8px;font-size:12px;color:#e4e4e7}
+/* Case Study Card */
+.project-card{background:linear-gradient(145deg,#141418,#1c1626);border:1px solid #3b2d54;border-radius:22px;padding:28px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.radar{width:95px;height:95px;border-radius:50%;border:2px solid #22c55e;background:radial-gradient(circle,rgba(34,197,94,.2),rgba(5,46,22,.6));position:relative;overflow:hidden;flex-shrink:0}
+.radar::before{content:'';position:absolute;top:50%;left:50%;width:50%;height:50%;background:linear-gradient(45deg,rgba(34,197,94,.9),transparent);transform-origin:0 0;animation:spin 2.5s linear infinite}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:16px}
+.case-box{background:rgba(9,9,11,.6);padding:12px;border-radius:12px;border:1px solid #27272a}
+.case-box strong{display:block;font-size:12px;color:#c084fc;margin-bottom:4px}
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:14px}
+.g-item{background:#121215;border:1px solid #27272a;border-radius:16px;overflow:hidden;cursor:pointer;transition:.3s}
+.g-item:hover{border-color:#a855f7;transform:scale(1.02)}
+.g-item img{width:100%;height:195px;object-fit:cover;display:block}
+.g-item span{display:block;padding:10px;font-size:13px;color:#d4d4d8;text-align:center}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:999;justify-content:center;align-items:center;flex-direction:column;padding:16px}
+.modal img{max-width:94%;max-height:80vh;border-radius:12px;border:1px solid #a855f7}
+.modal b{position:absolute;top:16px;right:24px;font-size:36px;cursor:pointer}
+footer{text-align:center;padding:40px 20px;color:#71717a;font-size:13px;border-top:1px solid #27272a;margin-top:60px}
+@keyframes spin{to{transform:rotate(360deg)}}
 </style>
 </head>
 <body>
 <header>
-  <div class="logo">Tejashri.</div>
+  <div class="logo">Tejashri<span>.</span></div>
   <nav>
-    <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
-    <a href="#projects">Projects</a><a href="#sketches">Sketches</a><a href="#photography">Photography</a>
-    <a href="#github">GitHub</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a>
+    <a href="#sketches">Sketches</a><a href="#photography">Photos</a><a href="#contact">Contact</a>
   </nav>
 </header>
-<section class="hero" id="home">
-  <div class="tag">✨ WELCOME TO MY CREATIVE WORLD</div>
-  <h1>Hi, I'm <span>Tejashri</span></h1>
-  <p style="color:#c4c9dc;max-width:580px">Computer Science Engineering Student | Artist | Photographer | Dreamer</p>
-  <a href="#about" class="btn">Explore My Portfolio ↓</a>
-</section>
-<section id="about">
-  <h2 class="title">About Me</h2>
-  <div class="box"><p>Hello! I am Tejashri Tatyasaheb Patil, a Computer Science Engineering student at TKIET, Warananagar. I love exploring the world through creativity, art and technology. Sketching, painting, photography and travelling are some of my favourite interests. I believe every new skill is an opportunity to grow.</p></div>
-</section>
-<section id="education">
-  <h2 class="title">My Education</h2>
-  <div class="cards">
-    <div class="card"><h3>SSC</h3><p><strong>97.60%</strong></p><p>Hon. Babanraoji Shinde Vidyalaya, Akole Khurd</p></div>
-    <div class="card"><h3>HSC</h3><p><strong>74.67%</strong></p><p>Science Stream</p></div>
-    <div class="card"><h3>MHT-CET</h3><p><strong>87.49 Percentile</strong></p><p>PCM Group</p></div>
-    <div class="card"><h3>Currently Studying</h3><p><strong>Computer Science Engineering</strong></p><p>TKIET, Warananagar</p></div>
-  </div>
-</section>
-<section id="projects">
-  <h2 class="title">My Projects 🚀</h2>
-  <div class="cards" style="max-width:750px;margin:auto">
-    <div class="card radar-box">
-      <div class="radar"></div>
-      <div style="flex:1">
-        <span class="badge">In Progress ⚙️</span>
-        <h3>Ultrasonic Radar System</h3>
-        <p>Currently building an active Radar detection system capable of scanning surroundings, detecting nearby objects, and measuring their distance and angle in real time.</p>
+<div class="container">
+  <section class="hero" id="about">
+    <div class="pill"><span class="dot"></span> CSE Student @ TKIET, Warananagar</div>
+    <h1>Designing & Building with <span>Creativity & Code.</span></h1>
+    <p>Hi, I'm <strong>Tejashri Tatyasaheb Patil</strong> — a Computer Science Engineering student passionate about UI/UX design, hardware prototyping, sketching, and nature photography.</p>
+    <div class="btn-row">
+      <a href="#projects" class="btn btn-primary">View Featured Project</a>
+      <a href="https://github.com" target="_blank" class="btn btn-secondary">GitHub Profile ↗</a>
+    </div>
+  </section>
+
+  <div class="sec-label" id="education">01 / Education & Skills</div>
+  <div class="bento">
+    <div class="b-card"><h3>B.Tech in CSE</h3><div class="stat">Pursuing</div><p>TKIET, Warananagar</p></div>
+    <div class="b-card"><h3>SSC (10th)</h3><div class="stat">97.60%</div><p>Hon. Babanraoji Shinde Vidyalaya, Akole Khurd</p></div>
+    <div class="b-card"><h3>HSC (12th)</h3><div class="stat">74.67%</div><p>Science Stream (PCM)</p></div>
+    <div class="b-card"><h3>MHT-CET</h3><div class="stat">87.49%ile</div><p>Engineering Entrance</p></div>
+    <div class="b-card" style="grid-column:1/-1">
+      <h3>Technical & Creative Toolkit</h3>
+      <div class="skills">
+        <span class="skill">HTML5 & CSS3</span><span class="skill">C / C++</span><span class="skill">Arduino & Sensors</span>
+        <span class="skill">UI/UX Layout</span><span class="skill">Portrait Sketching</span><span class="skill">Nature Photography</span>
       </div>
     </div>
   </div>
-</section>
-<section id="sketches">
-  <h2 class="title">My Sketches ✏️</h2>
-  <div class="gallery">
-    <div class="item" onclick="show('sketch-01.webp','Sketch 01')"><img src="sketch-01.webp"><p>Sketch 01</p></div>
-    <div class="item" onclick="show('sketch-02.webp','Sketch 02')"><img src="sketch-02.webp"><p>Sketch 02</p></div>
-    <div class="item" onclick="show('sketch-03.webp','Sketch 03')"><img src="sketch-03.webp"><p>Sketch 03</p></div>
-    <div class="item" onclick="show('sketch-04.webp','Sketch 04')"><img src="sketch-04.webp"><p>Sketch 04</p></div>
-    <div class="item" onclick="show('sketch-05.webp','Sketch 05')"><img src="sketch-05.webp"><p>Sketch 05</p></div>
-    <div class="item" onclick="show('sketch-06.webp','Sketch 06')"><img src="sketch-06.webp"><p>Sketch 06</p></div>
-    <div class="item" onclick="show('sketch-07.webp','Sketch 07')"><img src="sketch-07.webp"><p>Sketch 07</p></div>
-    <div class="item" onclick="show('sketch-08.webp','Sketch 08')"><img src="sketch-08.webp"><p>Sketch 08</p></div>
-    <div class="item" onclick="show('sketch-09.webp','Sketch 09')"><img src="sketch-09.webp"><p>Sketch 09</p></div>
-    <div class="item" onclick="show('sketch-10.webp','Sketch 10')"><img src="sketch-10.webp"><p>Sketch 10</p></div>
-    <div class="item" onclick="show('sketch-11.jpg','Sketch 11')"><img src="sketch-11.jpg"><p>Sketch 11</p></div>
-  </div>
-</section>
-<section id="photography">
-  <h2 class="title">My Photography 📸</h2>
-  <div class="gallery">
-    <div class="item" onclick="show('photo-01.webp','Photography 01')"><img src="photo-01.webp"><p>Photography 01</p></div>
-    <div class="item" onclick="show('photo-02.webp','Photography 02')"><img src="photo-02.webp"><p>Photography 02</p></div>
-    <div class="item" onclick="show('photo-03.webp','Photography 03')"><img src="photo-03.webp"><p>Photography 03</p></div>
-    <div class="item" onclick="show('photo-04.webp','Photography 04')"><img src="photo-04.webp"><p>Photography 04</p></div>
-    <div class="item" onclick="show('photo-05.webp','Photography 05')"><img src="photo-05.webp"><p>Photography 05</p></div>
-    <div class="item" onclick="show('photo-06.webp','Photography 06')"><img src="photo-06.webp"><p>Photography 06</p></div>
-    <div class="item" onclick="show('photo-07.webp','Photography 07')"><img src="photo-07.webp"><p>Photography 07</p></div>
-    <div class="item" onclick="show('photo-08.webp','Photography 08')"><img src="photo-08.webp"><p>Photography 08</p></div>
-  </div>
-</section>
-<section id="github">
-  <h2 class="title">My GitHub 💻</h2>
-  <div class="box"><p>Explore my coding journey and projects.</p><a class="btn" href="https://github.com" target="_blank">Visit My GitHub Profile</a></div>
-</section>
-<section class="contact" id="contact">
-  <h2 class="title">Get In Touch</h2>
-  <p>Email: <a href="mailto:ttpatil@gmail.com">ttpatil@gmail.com</a></p>
-  <p>GitHub: <a href="https://github.com" target="_blank">https://github.com</a></p>
-  <p>Thank you for visiting my portfolio!</p>
-</section>
-<footer>© 2026 Tejashri Tatyasaheb Patil | Made with Creativity ♡</footer>
-<div id="m" class="modal" onclick="this.style.display='none'"><span>&times;</span><img id="mi"><p id="mc" style="color:#fff;margin-top:10px"></p></div>
-<script>function show(s,t){document.getElementById('mi').src=s;document.getElementById('mc').innerText=t;document.getElementById('m').style.display='flex'}</script>
-</body>
-</html>
 
+  <div class="sec-label" id="projects">02 / Featured Engineering Case Study</div>
+  <div class="project-card">
+    <div class="radar"></div>
+    <div style="flex:1">
+      <span class="pill" style="margin-bottom:8px">In Progress • Hardware + Code</span>
+      <h3 style="font-size:22px;margin-bottom:6px">Ultrasonic Radar Detection System</h3>
+      <p style="color:#a1a1aa;font-size:14px">Real-time object detection and distance mapping radar prototype.</p>
+      <div class="case-grid">
+        <div class="case-box"><strong>Problem</strong>Detecting nearby obstacles accurately with angle & distance data.</div>
+        <div class="case-box"><strong>Tech Stack</strong>Arduino Uno, Ultrasonic Sensor (HC-SR04), Servo Motor.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-label" id="sketches">03 / Sketchbook Gallery (Tap to Expand)</div>
+  <div class="gallery">
+    <div class="g-item" onclick="openImg('sketch-01.webp','Sketch 01')"><img src="sketch-01.webp"><span>Sketch 01</span></div>
+    <div class="g-item" onclick="openImg('sketch-02.webp','Sketch 02')"><img src="sketch-02.webp"><span>Sketch 02</span></div>
+    <div class="g-item" onclick="openImg('sketch-03.webp','Sketch 03')"><img src="sketch-03.webp"><span>Sketch 03</span></div>
+    <div class="g-item" onclick="openImg('sketch-04.webp','Sketch 04')"><img src="sketch-04.webp"><span>Sketch 04</span></div>
+    <div class="g-item" onclick="openImg('sketch-05.webp','Sketch 05')"><img src="sketch-05.webp"><span>Sketch 05</span></div>
+    <div class="g-item" onclick="openImg('sketch-06.webp','Sketch 06')"><img src="sketch-06.webp"><span>Sketch 06</span></div>
+    <div class="g-item" onclick="openImg('sketch-07.webp','Sketch 07')"><img src="sketch-07.webp"><span>Sketch 07</span></div>
+    <div class="g-item" onclick="openImg('sketch-08.webp','Sketch 08')"><img src="sketch-08.webp"><span>Sketch 08</span></div>
+    <div class="g-item" onclick="openImg('sketch-09.webp','Sketch 09')"><img src="sketch-09.webp"><span>Sketch 09</span></div>
+    <div class="g-item" onclick="openImg('sketch-10.webp','Sketch 10')"><img src="sketch-10.webp"><span>Sketch 10</span></div>
+    <div class="g-item" onclick="openImg('sketch-11.jpg','Sketch 11')"><img src="sketch-11.jpg"><span>Sketch 11</span></div>
+  </div>
+
+  <div class="sec-label" id="photography">04 / Nature Through My Lens (Tap to Expand)</div>
+  <div class="gallery">
+    <div class="g-item" onclick="openImg('photo-01.webp','Photography 01')"><img src="photo-01.webp"><span>Photography 01</span></div>
+    <div class="g-item" onclick="openImg('photo-02.webp','Photography 02')"><img src="photo-02.webp"><span>Photography 02</span></div>
+    <div class="g-item" onclick="openImg('photo-03.webp','Photography 03')"><img src="photo-03.webp"><span>Photography 03</span></div>
+    <div class="g-item" onclick="openImg('photo-04.webp','Photography 04')"><img src="photo-04.webp"><span>Photography 04</span></div>
+    <div class="g-item" onclick="openImg('photo-05.webp','Photography 05')"><img src="photo-05.webp"><span>Photography 05</span></div>
+    <div class="g-item" onclick="openImg('photo-06.webp','Photography 06')"><img src="photo-06.webp"><span>Photography 06</span></div>
+    <div class="g-item" onclick="openImg('photo-07.webp','Photography 07')"><img src="photo-07.webp"><span>Photography 07</span></div>
+    <div class="g-item" onclick="openImg('photo-08.webp','Photography 08')"><img src="photo-08.webp"><span>Photography 08</span></div>
+  </div>
+
+  <div class="sec-label" id="contact">05 / Connect With Me</div>
+
+  
