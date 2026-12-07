@@ -1,372 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tejashri | Creative Portfolio</title>
-
-<style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'Segoe UI', sans-serif;
-  background: #0b1020;
-  color: #ffffff;
-  overflow-x: hidden;
-}
-
-header {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  padding: 18px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: rgba(11,16,32,0.9);
-  backdrop-filter: blur(12px);
-  z-index: 100;
-  border-bottom: 1px solid #252d48;
-}
-
-.logo {
-  font-size: 24px;
-  font-weight: bold;
-  color: #a78bfa;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin-left: 18px;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #a78bfa;
-}
-
-.hero {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 120px 20px 60px;
-  background:
-    radial-gradient(circle at top, #34245e, transparent 55%),
-    #0b1020;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 8vw, 70px);
-  margin-bottom: 15px;
-  animation: appear 1.2s ease;
-}
-
-.hero h1 span {
-  color: #a78bfa;
-}
-
-.hero p {
-  color: #c4c9dc;
-  font-size: 18px;
-  max-width: 600px;
-  line-height: 1.7;
-}
-
-.tag {
-  color: #c4b5fd;
-  border: 1px solid #8b5cf6;
-  padding: 8px 18px;
-  border-radius: 30px;
-  margin-bottom: 22px;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 28px;
-  padding: 13px 25px;
-  border-radius: 30px;
-  background: #8b5cf6;
-  color: white;
-  text-decoration: none;
-  transition: 0.3s;
-}
-
-.btn:hover {
-  background: #6d28d9;
-  transform: translateY(-4px);
-}
-
-section {
-  padding: 90px 8%;
-}
-
-.section-title {
-  text-align: center;
-  font-size: 35px;
-  margin-bottom: 40px;
-  color: #c4b5fd;
-}
-
-.about {
-  max-width: 850px;
-  margin: auto;
-  text-align: center;
-  line-height: 1.9;
-  color: #d4d8e8;
-  font-size: 17px;
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 22px;
-}
-
-.card {
-  background: #171f36;
-  border: 1px solid #303b5c;
-  border-radius: 18px;
-  padding: 25px;
-  transition: 0.3s;
-}
-
-.card:hover {
-  transform: translateY(-8px);
-  border-color: #a78bfa;
-  box-shadow: 0 10px 30px #8b5cf633;
-}
-
-.card h3 {
-  color: #c4b5fd;
-  margin-bottom: 12px;
-}
-
-.card p {
-  color: #c4c9dc;
-  line-height: 1.7;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 20px;
-}
-
-.gallery-item {
-  background: #171f36;
-  border-radius: 15px;
-  overflow: hidden;
-  border: 1px solid #303b5c;
-  transition: 0.3s;
-}
-
-.gallery-item:hover {
-  transform: scale(1.03);
-  border-color: #a78bfa;
-}
-
-.gallery-item img {
-  width: 100%;
-  height: 260px;
-  object-fit: cover;
-  display: block;
-  background: #252d48;
-}
-
-.gallery-item p {
-  padding: 13px;
-  text-align: center;
-  color: #d4d8e8;
-  font-weight: 500;
-}
-
-.contact {
-  text-align: center;
-  background: #11182b;
-  line-height: 2.2;
-}
-
-.contact a {
-  color: #c4b5fd;
-  text-decoration: none;
-}
-
-footer {
-  text-align: center;
-  padding: 25px;
-  color: #aab1c8;
-  border-top: 1px solid #252d48;
-}
-
-@keyframes appear {
-  from {
-    opacity: 0;
-    transform: translateY(25px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-@media(max-width: 700px) {
-  header {
-    padding: 15px 5%;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-  }
-
-  nav a {
-    margin: 0;
-    font-size: 12px;
-  }
-
-  section {
-    padding: 75px 6%;
-  }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejashri | Creative Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; scroll-behavior: smooth; }
+        body { background-color: #0b0f19; color: #ffffff; line-height: 1.6; }
+        header { background-color: #111827; padding: 20px; text-align: center; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid #1f2937; }
+        header h1 { color: #818cf8; font-size: 2rem; margin-bottom: 10px; }
+        nav a { color: #e5e7eb; text-decoration: none; margin: 0 10px; font-size: 0.95rem; font-weight: 500; }
+        nav a:hover { color: #818cf8; }
+        section { padding: 50px 20px; max-width: 1100px; margin: auto; }
+        h2 { text-align: center; font-size: 2rem; color: #818cf8; margin-bottom: 30px; }
+        .about-box, .edu-card, .contact-box { background: #1e293b; padding: 25px; border-radius: 12px; border: 1px solid #334155; text-align: center; max-width: 700px; margin: 0 auto 20px auto; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+        .card { background: #1e293b; border-radius: 12px; overflow: hidden; border: 1px solid #334155; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); border-color: #818cf8; }
+        .card img { width: 100%; height: 280px; object-fit: cover; display: block; }
+        .card p { padding: 15px; text-align: center; font-weight: 500; color: #f3f4f6; }
+        footer { text-align: center; padding: 20px; background: #111827; color: #9ca3af; font-size: 0.9rem; margin-top: 40px; }
+    </style>
 </head>
-
 <body>
 
-<header>
-  <div class="logo">Tejashri.</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#sketches">Sketches</a>
-    <a href="#nature">Nature Photography</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+    <header>
+        <h1>Tejashri.</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#sketches">Sketches</a>
+            <a href="#photography">Nature Photography</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-<section class="hero" id="home">
-  <div class="tag">WELCOME TO MY CREATIVE WORLD</div>
-  <h1>Hi, I'm <span>Tejashri</span></h1>
-  <p>
-    Computer Science Engineering Student | Artist |
-    Nature Photographer | Dreamer
-  </p>
-  <a href="#about" class="btn">Explore My Portfolio ↓</a>
-</section>
+    <section id="home">
+        <div class="about-box">
+            <h2 style="margin-bottom: 10px;">Welcome to My Creative World ✨</h2>
+            <p>Hi, I'm <strong>Tejashri</strong> — an artist and nature photographer capturing beauty through pencil strokes and camera lenses.</p>
+        </div>
+    </section>
 
-<section id="about">
-  <h2 class="section-title">About Me</h2>
-  <div class="about">
-    <p>
-      Hello! I am Tejashri Tatyasaheb Patil, a Computer Science
-      Engineering student at TKIET, Warananagar.
-      I love exploring the world through creativity, art and technology.
-      Sketching, painting, nature photography and travelling are some of
-      my favourite interests.
-      I believe every new skill is an opportunity to grow.
-    </p>
-  </div>
-</section>
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-box">
+            <p>I am passionate about sketching portraits, traditional art, and capturing peaceful moments of nature. Every sketch and photograph here reflects my observation and creativity.</p>
+        </div>
+    </section>
 
-<section id="education">
-  <h2 class="section-title">My Education</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>SSC</h3>
-      <p>97.60%</p>
-      <p>Hon. Babanraoji Shinde Vidyalaya, Akole Khurd</p>
-    </div>
+    <section id="education">
+        <h2>Education</h2>
+        <div class="edu-card">
+            <h3>Academic Background</h3>
+            <p>Dedicated learner blending academic excellence with creative arts and photography.</p>
+        </div>
+    </section>
 
-    <div class="card">
-      <h3>HSC</h3>
-      <p>74.67%</p>
-      <p>Science Stream</p>
-    </div>
+    <section id="sketches">
+        <h2>Sketches 🎨</h2>
+        <div class="gallery">
+            <div class="card"><img src="sketch-01.webp" alt="Flute Player Krishna"><p>Flute Player Krishna</p></div>
+            <div class="card"><img src="sketch-02.webp" alt="Sketch 2"><p>Expressive Portrait</p></div>
+            <div class="card"><img src="sketch-03.webp" alt="Sketch 3"><p>Graceful Art</p></div>
+            <div class="card"><img src="sketch-04.webp" alt="Sketch 4"><p>Pencil Shading Study</p></div>
+            <div class="card"><img src="sketch-05.webp" alt="Sketch 5"><p>Divine Artwork</p></div>
+            <div class="card"><img src="sketch-06.webp" alt="Sketch 6"><p>Traditional Sketch</p></div>
+            <div class="card"><img src="sketch-07.webp" alt="Sketch 7"><p>Detailed Portrait</p></div>
+            <div class="card"><img src="sketch-08.webp" alt="Sketch 8"><p>Creative Silhouette</p></div>
+            <div class="card"><img src="sketch-09.webp" alt="Sketch 9"><p>Artistic Vision</p></div>
+            <div class="card"><img src="sketch-10.webp" alt="Sketch 10"><p>Fine Line Art</p></div>
+            <div class="card"><img src="sketch-11.jpg" alt="Sketch 11"><p>Classic Sketch</p></div>
+        </div>
+    </section>
 
-    <div class="card">
-      <h3>MHT-CET</h3>
-      <p>87.49 Percentile</p>
-      <p>PCM Group</p>
-    </div>
+    <section id="photography">
+        <h2>Nature Photography 🌿</h2>
+        <div class="gallery">
+            <div class="card"><img src="photo-01.webp" alt="Twilight Palm Silhouettes"><p>Twilight Palm Silhouettes</p></div>
+            <div class="card"><img src="photo-02.webp" alt="Photo 2"><p>Golden Hour Glow</p></div>
+            <div class="card"><img src="photo-03.webp" alt="Photo 3"><p>Serene Sky</p></div>
+            <div class="card"><img src="photo-04.webp" alt="Photo 4"><p>Nature's Harmony</p></div>
+            <div class="card"><img src="photo-05.webp" alt="Photo 5"><p>Morning Dew & Greens</p></div>
+            <div class="card"><img src="photo-06.webp" alt="Photo 6"><p>Peaceful Horizon</p></div>
+            <div class="card"><img src="photo-07.webp" alt="Photo 7"><p>Evening Breeze</p></div>
+            <div class="card"><img src="photo-08.webp" alt="Photo 8"><p>Natural Beauty</p></div>
+        </div>
+    </section>
 
-    <div class="card">
-      <h3>Currently Studying</h3>
-      <p>Computer Science Engineering</p>
-      <p>TKIET, Warananagar</p>
-    </div>
-  </div>
-</section>
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="contact-box">
+            <p>Thank you for visiting my portfolio!</p>
+            <p style="margin-top: 8px; color: #818cf8;">GitHub: @tejashri-coder</p>
+        </div>
+    </section>
 
-<section id="sketches">
-  <h2 class="section-title">My Sketches ✏️</h2>
-  <div class="gallery">
-    <div class="gallery-item"><img src="images/sketch-01.jpg" alt="Chhatrapati Shivaji Maharaj"><p>Chhatrapati Shivaji Maharaj</p></div>
-    <div class="gallery-item"><img src="images/sketch-02.jpg" alt="Bal Krishna with Lotus"><p>Bal Krishna with Lotus</p></div>
-    <div class="gallery-item"><img src="images/sketch-03.jpg" alt="Radha Krishna"><p>Radha Krishna</p></div>
-    <div class="gallery-item"><img src="images/sketch-04.jpg" alt="Bal Krishna & Calf"><p>Bal Krishna & Calf</p></div>
-    <div class="gallery-item"><img src="images/sketch-05.jpg" alt="Makhan Chor Krishna"><p>Makhan Chor Krishna</p></div>
-    <div class="gallery-item"><img src="images/sketch-06.jpg" alt="Divine Krishna"><p>Divine Krishna</p></div>
-    <div class="gallery-item"><img src="images/sketch-07.jpg" alt="Modern Krishna"><p>Modern Krishna</p></div>
-    <div class="gallery-item"><img src="images/sketch-08.jpg" alt="Shree Ganesh"><p>Shree Ganesh</p></div>
-    <div class="gallery-item"><img src="images/sketch-09.jpg" alt="Krishna Portrait"><p>Krishna Portrait</p></div>
-    <div class="gallery-item"><img src="images/sketch-10.jpg" alt="Stylish Krishna"><p>Stylish Krishna</p></div>
-    <div class="gallery-item"><img src="images/sketch-11.jpg" alt="Flute Player Krishna"><p>Flute Player Krishna</p></div>
-  </div>
-</section>
-
-<section id="nature">
-  <h2 class="section-title">Nature Photography 🌿</h2>
-  <div class="gallery">
-    <div class="gallery-item"><img src="images/nature-01.jpg" alt="Twilight Palm Silhouettes"><p>Twilight Palm Silhouettes</p></div>
-    <div class="gallery-item"><img src="images/nature-02.jpg" alt="Dusk Horizon"><p>Dusk Horizon</p></div>
-    <div class="gallery-item"><img src="images/nature-03.jpg" alt="Evening Sky & Clouds"><p>Evening Sky & Clouds</p></div>
-    <div class="gallery-item"><img src="images/nature-04.jpg" alt="Crimson Sunset"><p>Crimson Sunset</p></div>
-    <div class="gallery-item"><img src="images/nature-05.jpg" alt="Golden Cloudscape"><p>Golden Cloudscape</p></div>
-    <div class="gallery-item"><img src="images/nature-06.jpg" alt="Blue Hour Breeze"><p>Blue Hour Breeze</p></div>
-    <div class="gallery-item"><img src="images/nature-07.jpg" alt="Sunset Through Leaves"><p>Sunset Through Leaves</p></div>
-    <div class="gallery-item"><img src="images/nature-08.jpg" alt="Amber Sky Lines"><p>Amber Sky Lines</p></div>
-  </div>
-</section>
-
-<section id="github">
-  <h2 class="section-title">My GitHub 💻</h2>
-  <div class="about">
-    <p>Explore my coding journey and projects.</p>
-    <a class="btn" href="https://github.com"
-       target="_blank" rel="noopener">
-       Visit My GitHub Profile
-    </a>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <h2 class="section-title">Get In Touch</h2>
-  <p>Email: <a href="mailto:ttpatil@gmail.com">ttpatil@gmail.com</a></p>
-  <p>GitHub: <a href="https://github.com">
-    https://github.com</a></p>
-  <p>Thank you for visiting my portfolio!</p>
-</section>
-
-<footer>
-  © 2026 Tejashri Tatyasaheb Patil | Made with Creativity ♡
-</footer>
+    <footer>
+        <p>© 2026 Tejashri. All Rights Reserved.</p>
+    </footer>
 
 </body>
-      </html>
-
-
-      
+</html>
