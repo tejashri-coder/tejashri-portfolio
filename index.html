@@ -4,489 +4,129 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Tejashri | Creative Portfolio</title>
-
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: 'Segoe UI', sans-serif;
-  background: #070b19;
-  color: #ffffff;
-  overflow-x: hidden;
-  position: relative;
-}
-
-/* Animated Background Orbs */
-.bg-orb {
-  position: fixed;
-  border-radius: 50%;
-  filter: blur(80px);
-  z-index: -1;
-  opacity: 0.45;
-  animation: orbFloat 10s infinite alternate ease-in-out;
-}
-.orb-1 {
-  width: 320px;
-  height: 320px;
-  background: #7c3aed;
-  top: 10%;
-  left: -80px;
-}
-.orb-2 {
-  width: 350px;
-  height: 350px;
-  background: #db2777;
-  bottom: 10%;
-  right: -80px;
-  animation-delay: 3s;
-}
-
-header {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  padding: 15px 5%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  background: rgba(7, 11, 25, 0.85);
-  backdrop-filter: blur(15px);
-  z-index: 100;
-  border-bottom: 1px solid rgba(167, 139, 250, 0.25);
-  animation: slideDown 0.8s ease;
-}
-
-.logo {
-  font-size: 26px;
-  font-weight: bold;
-  background: linear-gradient(90deg, #c4b5fd, #f472b6, #818cf8);
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: gradientFlow 3s linear infinite;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-}
-
-nav a {
-  color: #e2e8f0;
-  text-decoration: none;
-  font-size: 13px;
-  position: relative;
-  transition: color 0.3s, transform 0.3s;
-}
-
-nav a:hover {
-  color: #f472b6;
-  transform: translateY(-2px);
-}
-
-.hero {
-  min-height: 95vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 135px 20px 50px;
-}
-
-.tag {
-  color: #e9d5ff;
-  border: 1px solid #a855f7;
-  padding: 9px 22px;
-  border-radius: 30px;
-  margin-bottom: 22px;
-  background: rgba(168, 85, 247, 0.15);
-  box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
-  animation: floatBadge 3s infinite ease-in-out;
-}
-
-.hero h1 {
-  font-size: clamp(40px, 8vw, 72px);
-  margin-bottom: 15px;
-  animation: popIn 1s ease;
-}
-
-.hero h1 span {
-  background: linear-gradient(90deg, #a78bfa, #f472b6, #38bdf8, #a78bfa);
-  background-size: 300% auto;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  animation: gradientFlow 4s linear infinite;
-}
-
-.typing-box {
-  color: #cbd5e1;
-  font-size: 18px;
-  min-height: 32px;
-  font-weight: 500;
-}
-
-.cursor {
-  display: inline-block;
-  width: 2px;
-  background-color: #f472b6;
-  animation: blink 0.7s infinite;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 26px;
-  padding: 14px 28px;
-  border-radius: 30px;
-  background: linear-gradient(135deg, #8b5cf6, #ec4899);
-  color: white;
-  text-decoration: none;
-  font-weight: 600;
-  animation: pulseGlow 2.5s infinite;
-  transition: transform 0.3s;
-}
-
-.btn:hover {
-  transform: translateY(-4px) scale(1.05);
-}
-
-section {
-  padding: 75px 6%;
-}
-
-.section-title {
-  text-align: center;
-  font-size: 33px;
-  margin-bottom: 35px;
-  background: linear-gradient(90deg, #c4b5fd, #f472b6);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-.about {
-  max-width: 850px;
-  margin: auto;
-  text-align: center;
-  line-height: 1.8;
-  color: #e2e8f0;
-  font-size: 16px;
-  background: rgba(23, 31, 54, 0.75);
-  backdrop-filter: blur(10px);
-  padding: 28px;
-  border-radius: 20px;
-  border: 1px solid rgba(167, 139, 250, 0.3);
-  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
-}
-
-.card {
-  background: rgba(23, 31, 54, 0.8);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(167, 139, 250, 0.25);
-  border-radius: 18px;
-  padding: 24px;
-  position: relative;
-  overflow: hidden;
-  transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
-}
-
-.card::after {
-  content: '';
-  position: absolute;
-  top: -50%;
-  left: -60%;
-  width: 40%;
-  height: 200%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.08), transparent);
-  transform: rotate(25deg);
-  transition: left 0.6s ease;
-}
-
-.card:hover::after {
-  left: 130%;
-}
-
-.card:hover {
-  transform: translateY(-8px);
-  border-color: #f472b6;
-  box-shadow: 0 12px 35px rgba(236, 72, 153, 0.25);
-}
-
-.card h3 {
-  color: #c4b5fd;
-  margin-bottom: 10px;
-}
-
-.card p {
-  color: #cbd5e1;
-  line-height: 1.6;
-}
-
-/* Radar Animation */
-.radar-box {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 24px;
-  flex-wrap: wrap;
-}
-
-.radar-circle {
-  width: 110px;
-  height: 110px;
-  border-radius: 50%;
-  border: 2px solid #10b981;
-  background: radial-gradient(circle, rgba(16, 185, 129, 0.22), rgba(6, 78, 59, 0.5));
-  position: relative;
-  overflow: hidden;
-  flex-shrink: 0;
-  box-shadow: 0 0 25px rgba(16, 185, 129, 0.4);
-}
-
-.radar-circle::before {
-  content: '';
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 50%;
-  height: 50%;
-  background: linear-gradient(45deg, rgba(16, 185, 129, 0.9), transparent);
-  transform-origin: 0 0;
-  animation: radarSweep 2.2s linear infinite;
-}
-
-.radar-blip {
-  position: absolute;
-  width: 9px;
-  height: 9px;
-  background: #34d399;
-  border-radius: 50%;
-  top: 26%;
-  left: 64%;
-  box-shadow: 0 0 10px #34d399;
-  animation: blipPulse 2.2s infinite;
-}
-
-.status-badge {
-  display: inline-block;
-  background: rgba(16, 185, 129, 0.15);
-  color: #34d399;
-  border: 1px solid #10b981;
-  padding: 4px 12px;
-  border-radius: 20px;
-  font-size: 12px;
-  margin-bottom: 10px;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 18px;
-}
-
-.gallery-item {
-  background: #171f36;
-  border-radius: 16px;
-  overflow: hidden;
-  border: 1px solid rgba(167, 139, 250, 0.25);
-  cursor: pointer;
-  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
-}
-
-.gallery-item:hover {
-  transform: translateY(-7px) scale(1.03);
-  border-color: #f472b6;
-  box-shadow: 0 12px 28px rgba(139, 92, 246, 0.35);
-}
-
-.gallery-item img {
-  width: 100%;
-  height: 220px;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.5s ease;
-}
-
-.gallery-item:hover img {
-  transform: scale(1.08);
-}
-
-.gallery-item p {
-  padding: 12px;
-  text-align: center;
-  color: #e2e8f0;
-  font-weight: 500;
-}
-
-.lightbox {
-  display: none;
-  position: fixed;
-  z-index: 999;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.92);
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  padding: 20px;
-  animation: fadeIn 0.3s ease;
-}
-
-.lightbox img {
-  max-width: 92%;
-  max-height: 80vh;
-  border-radius: 12px;
-  border: 2px solid #f472b6;
-  box-shadow: 0 0 30px rgba(236, 72, 153, 0.5);
-  animation: popIn 0.3s ease;
-}
-
-.lightbox-caption {
-  color: #f1f5f9;
-  margin-top: 12px;
-  font-size: 17px;
-}
-
-.close-btn {
-  position: absolute;
-  top: 15px;
-  right: 25px;
-  color: #ffffff;
-  font-size: 40px;
-  cursor: pointer;
-}
-
-.contact {
-  text-align: center;
-  background: rgba(17, 24, 43, 0.85);
-  line-height: 2.2;
-}
-
-.contact a {
-  color: #f472b6;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-footer {
-  text-align: center;
-  padding: 22px;
-  color: #94a3b8;
-  border-top: 1px solid rgba(167, 139, 250, 0.2);
-}
-
-/* Keyframes */
-@keyframes orbFloat {
-  0% { transform: translate(0, 0) scale(1); }
-  100% { transform: translate(40px, 50px) scale(1.2); }
-}
-
-@keyframes floatBadge {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-7px); }
-}
-
-@keyframes gradientFlow {
-  to { background-position: 300% center; }
-}
-
-@keyframes pulseGlow {
-  0%, 100% { box-shadow: 0 0 18px rgba(236, 72, 153, 0.5); }
-  50% { box-shadow: 0 0 32px rgba(139, 92, 246, 0.85); }
-}
-
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
-}
-
-@keyframes radarSweep {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-@keyframes blipPulse {
-  0%, 60%, 100% { opacity: 0; transform: scale(0.5); }
-  75% { opacity: 1; transform: scale(1.5); }
-}
-
-@keyframes popIn {
-  from { opacity: 0; transform: scale(0.9); }
-  to { opacity: 1; transform: scale(1); }
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes slideDown {
-  from { transform: translateY(-100%); }
-  to { transform: translateY(0); }
-}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'Segoe UI',sans-serif;background:#0b1020;color:#fff;overflow-x:hidden}
+header{position:fixed;top:0;width:100%;padding:14px 5%;display:flex;flex-direction:column;align-items:center;gap:8px;background:rgba(11,16,32,.92);backdrop-filter:blur(10px);z-index:100;border-bottom:1px solid #252d48}
+.logo{font-size:23px;font-weight:bold;color:#a78bfa}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+nav a{color:#fff;text-decoration:none;font-size:13px}
+nav a:hover{color:#a78bfa}
+.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 20px 40px;background:radial-gradient(circle at top,#34245e,transparent 60%),#0b1020}
+.hero h1{font-size:clamp(36px,8vw,65px);margin-bottom:12px}
+.hero h1 span{background:linear-gradient(90deg,#a78bfa,#f472b6,#818cf8);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.tag{color:#c4b5fd;border:1px solid #8b5cf6;padding:7px 16px;border-radius:30px;margin-bottom:18px;background:rgba(139,92,246,.12);animation:float 3s infinite ease-in-out}
+.btn{display:inline-block;margin-top:20px;padding:12px 24px;border-radius:30px;background:linear-gradient(135deg,#8b5cf6,#6d28d9);color:#fff;text-decoration:none;font-weight:600}
+section{padding:65px 6%}
+.title{text-align:center;font-size:30px;margin-bottom:30px;color:#c4b5fd}
+.box{max-width:850px;margin:auto;text-align:center;line-height:1.8;color:#d4d8e8;background:#171f36;padding:24px;border-radius:18px;border:1px solid #303b5c}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{background:#171f36;border:1px solid #303b5c;border-radius:16px;padding:20px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#a78bfa}
+.card h3{color:#c4b5fd;margin-bottom:8px}
+.card p{color:#c4c9dc;line-height:1.6}
+.radar-box{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
+.radar{width:95px;height:95px;border-radius:50%;border:2px solid #10b981;background:radial-gradient(circle,rgba(16,185,129,.2),rgba(6,78,59,.4));position:relative;overflow:hidden;flex-shrink:0}
+.radar::before{content:'';position:absolute;top:50%;left:50%;width:50%;height:50%;background:linear-gradient(45deg,rgba(16,185,129,.85),transparent);transform-origin:0 0;animation:sweep 2.5s linear infinite}
+.badge{display:inline-block;background:rgba(16,185,129,.15);color:#34d399;border:1px solid #10b981;padding:3px 10px;border-radius:20px;font-size:12px;margin-bottom:8px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px}
+.item{background:#171f36;border-radius:14px;overflow:hidden;border:1px solid #303b5c;cursor:pointer;transition:.3s}
+.item:hover{transform:scale(1.03);border-color:#a78bfa}
+.item img{width:100%;height:200px;object-fit:cover;display:block}
+.item p{padding:10px;text-align:center;color:#d4d8e8;font-size:14px}
+.modal{display:none;position:fixed;z-index:999;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.92);justify-content:center;align-items:center;flex-direction:column;padding:15px}
+.modal img{max-width:94%;max-height:80vh;border-radius:10px;border:2px solid #8b5cf6}
+.modal span{position:absolute;top:15px;right:25px;color:#fff;font-size:38px;cursor:pointer}
+.contact{text-align:center;background:#11182b;line-height:2.1}
+.contact a{color:#c4b5fd;text-decoration:none;font-weight:bold}
+footer{text-align:center;padding:20px;color:#aab1c8;border-top:1px solid #252d48;font-size:14px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes sweep{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 </style>
 </head>
-
 <body>
-
-<div class="bg-orb orb-1"></div>
-<div class="bg-orb orb-2"></div>
-
 <header>
   <div class="logo">Tejashri.</div>
   <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#projects">Projects</a>
-    <a href="#sketches">Sketches</a>
-    <a href="#photography">Photography</a>
-    <a href="#github">GitHub</a>
-    <a href="#contact">Contact</a>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+    <a href="#projects">Projects</a><a href="#sketches">Sketches</a><a href="#photography">Photography</a>
+    <a href="#github">GitHub</a><a href="#contact">Contact</a>
   </nav>
 </header>
-
 <section class="hero" id="home">
   <div class="tag">✨ WELCOME TO MY CREATIVE WORLD</div>
   <h1>Hi, I'm <span>Tejashri</span></h1>
-  <div class="typing-box"><span id="typed">Computer Science Engineering Student</span><span class="cursor">&nbsp;</span></div>
+  <p style="color:#c4c9dc;max-width:580px">Computer Science Engineering Student | Artist | Photographer | Dreamer</p>
   <a href="#about" class="btn">Explore My Portfolio ↓</a>
 </section>
-
 <section id="about">
-  <h2 class="section-title">About Me</h2>
-  <div class="about">
-    <p>
-      Hello! I am Tejashri Tatyasaheb Patil, a Computer Science Engineering student at TKIET, Warananagar. I love exploring the world through creativity, art and technology. Sketching, painting, photography and travelling are some of my favourite interests. I believe every new skill is an opportunity to grow.
-    </p>
+  <h2 class="title">About Me</h2>
+  <div class="box"><p>Hello! I am Tejashri Tatyasaheb Patil, a Computer Science Engineering student at TKIET, Warananagar. I love exploring the world through creativity, art and technology. Sketching, painting, photography and travelling are some of my favourite interests. I believe every new skill is an opportunity to grow.</p></div>
+</section>
+<section id="education">
+  <h2 class="title">My Education</h2>
+  <div class="cards">
+    <div class="card"><h3>SSC</h3><p><strong>97.60%</strong></p><p>Hon. Babanraoji Shinde Vidyalaya, Akole Khurd</p></div>
+    <div class="card"><h3>HSC</h3><p><strong>74.67%</strong></p><p>Science Stream</p></div>
+    <div class="card"><h3>MHT-CET</h3><p><strong>87.49 Percentile</strong></p><p>PCM Group</p></div>
+    <div class="card"><h3>Currently Studying</h3><p><strong>Computer Science Engineering</strong></p><p>TKIET, Warananagar</p></div>
   </div>
 </section>
-
-<section id="education">
-  <h2 class="section-title">My Education</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>SSC</h3>
-      <p>97.60%</p>
-      <p>Hon. Babanraoji Shinde Vidyalaya, Akole Khurd</p>
+<section id="projects">
+  <h2 class="title">My Projects 🚀</h2>
+  <div class="cards" style="max-width:750px;margin:auto">
+    <div class="card radar-box">
+      <div class="radar"></div>
+      <div style="flex:1">
+        <span class="badge">In Progress ⚙️</span>
+        <h3>Ultrasonic Radar System</h3>
+        <p>Currently building an active Radar detection system capable of scanning surroundings, detecting nearby objects, and measuring their distance and angle in real time.</p>
+      </div>
     </div>
-    <div class="card">
-      <h3>HSC</h3>
-      <p>74.67%</p>
+  </div>
+</section>
+<section id="sketches">
+  <h2 class="title">My Sketches ✏️</h2>
+  <div class="gallery">
+    <div class="item" onclick="show('sketch-01.webp','Sketch 01')"><img src="sketch-01.webp"><p>Sketch 01</p></div>
+    <div class="item" onclick="show('sketch-02.webp','Sketch 02')"><img src="sketch-02.webp"><p>Sketch 02</p></div>
+    <div class="item" onclick="show('sketch-03.webp','Sketch 03')"><img src="sketch-03.webp"><p>Sketch 03</p></div>
+    <div class="item" onclick="show('sketch-04.webp','Sketch 04')"><img src="sketch-04.webp"><p>Sketch 04</p></div>
+    <div class="item" onclick="show('sketch-05.webp','Sketch 05')"><img src="sketch-05.webp"><p>Sketch 05</p></div>
+    <div class="item" onclick="show('sketch-06.webp','Sketch 06')"><img src="sketch-06.webp"><p>Sketch 06</p></div>
+    <div class="item" onclick="show('sketch-07.webp','Sketch 07')"><img src="sketch-07.webp"><p>Sketch 07</p></div>
+    <div class="item" onclick="show('sketch-08.webp','Sketch 08')"><img src="sketch-08.webp"><p>Sketch 08</p></div>
+    <div class="item" onclick="show('sketch-09.webp','Sketch 09')"><img src="sketch-09.webp"><p>Sketch 09</p></div>
+    <div class="item" onclick="show('sketch-10.webp','Sketch 10')"><img src="sketch-10.webp"><p>Sketch 10</p></div>
+    <div class="item" onclick="show('sketch-11.jpg','Sketch 11')"><img src="sketch-11.jpg"><p>Sketch 11</p></div>
+  </div>
+</section>
+<section id="photography">
+  <h2 class="title">My Photography 📸</h2>
+  <div class="gallery">
+    <div class="item" onclick="show('photo-01.webp','Photography 01')"><img src="photo-01.webp"><p>Photography 01</p></div>
+    <div class="item" onclick="show('photo-02.webp','Photography 02')"><img src="photo-02.webp"><p>Photography 02</p></div>
+    <div class="item" onclick="show('photo-03.webp','Photography 03')"><img src="photo-03.webp"><p>Photography 03</p></div>
+    <div class="item" onclick="show('photo-04.webp','Photography 04')"><img src="photo-04.webp"><p>Photography 04</p></div>
+    <div class="item" onclick="show('photo-05.webp','Photography 05')"><img src="photo-05.webp"><p>Photography 05</p></div>
+    <div class="item" onclick="show('photo-06.webp','Photography 06')"><img src="photo-06.webp"><p>Photography 06</p></div>
+    <div class="item" onclick="show('photo-07.webp','Photography 07')"><img src="photo-07.webp"><p>Photography 07</p></div>
+    <div class="item" onclick="show('photo-08.webp','Photography 08')"><img src="photo-08.webp"><p>Photography 08</p></div>
+  </div>
+</section>
+<section id="github">
+  <h2 class="title">My GitHub 💻</h2>
+  <div class="box"><p>Explore my coding journey and projects.</p><a class="btn" href="https://github.com" target="_blank">Visit My GitHub Profile</a></div>
+</section>
+<section class="contact" id="contact">
+  <h2 class="title">Get In Touch</h2>
+  <p>Email: <a href="mailto:ttpatil@gmail.com">ttpatil@gmail.com</a></p>
+  <p>GitHub: <a href="https://github.com" target="_blank">https://github.com</a></p>
+  <p>Thank you for visiting my portfolio!</p>
+</section>
+<footer>© 2026 Tejashri Tatyasaheb Patil | Made with Creativity ♡</footer>
+<div id="m" class="modal" onclick="this.style.display='none'"><span>&times;</span><img id="mi"><p id="mc" style="color:#fff;margin-top:10px"></p></div>
+<script>function show(s,t){document.getElementById('mi').src=s;document.getElementById('mc').innerText=t;document.getElementById('m').style.display='flex'}</script>
+</body>
+</html>
 
-      
