@@ -3,92 +3,94 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tejashri Patil | Creative Engineer Portfolio</title>
+<title>Tejashri Patil | Creative Engineer</title>
 <link href="https://googleapis.com" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:'Plus Jakarta Sans',sans-serif;background:#f8fafc;color:#0f172a;line-height:1.6;overflow-x:hidden;background-image:radial-gradient(#cbd5e1 1px,transparent 1px);background-size:24px 24px}
-header{position:fixed;top:0;width:100%;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border-bottom:1px solid #e2e8f0;z-index:100}
-.logo{font-weight:800;font-size:21px;color:#0f172a}.logo span{color:#7c3aed}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:#060b19;color:#f1f5f9;line-height:1.6;overflow-x:hidden}
+/* Animated Circuit Background */
+.bg-circuit{position:fixed;inset:0;z-index:-2;background:radial-gradient(circle at 20% 20%,rgba(168,85,247,.16),transparent 40%),radial-gradient(circle at 80% 70%,rgba(56,189,248,.16),transparent 40%),#060b19}
+.bg-grid{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(56,189,248,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(168,85,247,.07) 1px,transparent 1px);background-size:40px 40px;animation:gridMove 12s linear infinite}
+.floats span{position:fixed;font-family:'JetBrains Mono',monospace;color:rgba(56,189,248,.22);font-weight:600;user-select:none;z-index:-1;animation:floatUp 10s linear infinite}
+header{position:fixed;top:0;width:100%;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;background:rgba(6,11,25,.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(56,189,248,.2);z-index:100}
+.logo{font-weight:800;font-size:21px;color:#fff}.logo span{color:#38bdf8}
 nav{display:flex;gap:14px;flex-wrap:wrap}
-nav a{color:#475569;text-decoration:none;font-size:13px;font-weight:600;transition:.2s}
-nav a:hover{color:#7c3aed}
+nav a{color:#cbd5e1;text-decoration:none;font-size:13px;font-weight:600;transition:.2s}
+nav a:hover{color:#38bdf8}
 .container{max-width:1050px;margin:auto;padding:100px 18px 50px}
-.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));align-items:center;gap:35px;padding:30px 0 45px}
-.pill{display:inline-flex;align-items:center;gap:8px;background:#ffffff;border:1px solid #e2e8f0;padding:6px 14px;border-radius:99px;font-size:12px;font-weight:600;color:#7c3aed;margin-bottom:16px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
-.dot{width:8px;height:8px;background:#10b981;border-radius:50%}
-.hero h1{font-size:clamp(34px,6vw,56px);font-weight:800;line-height:1.12;letter-spacing:-1px;margin-bottom:14px;color:#0f172a}
-.hero h1 span{background:linear-gradient(90deg,#7c3aed,#db2777);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
-.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.btn{padding:12px 22px;border-radius:12px;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer;border:none;transition:.2s}
-.btn-p{background:#7c3aed;color:#ffffff;box-shadow:0 6px 20px rgba(124,58,237,.25)}
-.btn-s{background:#ffffff;color:#0f172a;border:1px solid #cbd5e1}
-/* Light Floating Laptop Mockup */
-.laptop{display:flex;flex-direction:column;align-items:center;animation:float 4s ease-in-out infinite}
-.screen{width:275px;height:170px;background:#ffffff;border:4px solid #334155;border-radius:14px 14px 4px 4px;padding:15px;box-shadow:0 20px 40px rgba(15,23,42,.12)}
-.line{height:8px;border-radius:4px;margin-bottom:9px;animation:pulse 2s infinite alternate}
-.base{width:315px;height:12px;background:linear-gradient(90deg,#94a3b8,#e2e8f0,#94a3b8);border-radius:0 0 12px 12px;border:1px solid #94a3b8}
-.sec{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:#7c3aed;font-weight:800;margin:48px 0 16px}
-.timeline{border-left:2px solid #7c3aed;padding-left:20px;margin-left:8px;display:flex;flex-direction:column;gap:14px}
-.t-item{background:#ffffff;border:1px solid #e2e8f0;padding:18px 22px;border-radius:16px;position:relative;box-shadow:0 4px 15px rgba(0,0,0,.03)}
-.t-item::before{content:'';position:absolute;left:-27px;top:22px;width:12px;height:12px;background:#7c3aed;border-radius:50%;border:3px solid #f8fafc}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));align-items:center;gap:32px;padding:25px 0 40px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.35);padding:6px 14px;border-radius:99px;font-size:12px;color:#38bdf8;margin-bottom:14px}
+.dot{width:8px;height:8px;background:#22c55e;border-radius:50%;box-shadow:0 0 8px #22c55e}
+.hero h1{font-size:clamp(32px,6vw,54px);font-weight:800;line-height:1.12;margin-bottom:14px}
+.hero h1 span{background:linear-gradient(90deg,#38bdf8,#a855f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.btn{padding:11px 20px;border-radius:12px;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer;border:none;transition:.25s}
+.btn-p{background:linear-gradient(135deg,#38bdf8,#a855f7);color:#fff;box-shadow:0 6px 20px rgba(168,85,247,.35)}
+.btn-s{background:rgba(255,255,255,.06);color:#f1f5f9;border:1px solid rgba(168,85,247,.4)}
+/* Typing Terminal */
+.terminal{background:#0b1224;border:1px solid rgba(56,189,248,.4);border-radius:16px;overflow:hidden;box-shadow:0 20px 45px rgba(0,0,0,.6)}
+.t-bar{background:#111b33;padding:10px 14px;display:flex;align-items:center;gap:6px;border-bottom:1px solid rgba(255,255,255,.08)}
+.t-bar i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.t-body{padding:18px;font-family:'JetBrains Mono',monospace;font-size:13px;min-height:175px;color:#e2e8f0}
+.cursor{display:inline-block;width:8px;height:15px;background:#38bdf8;animation:blink .8s infinite;vertical-align:middle}
+.sec{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:#38bdf8;font-weight:800;margin:46px 0 16px}
+.timeline{border-left:2px solid #a855f7;padding-left:20px;margin-left:8px;display:flex;flex-direction:column;gap:14px}
+.t-item{background:rgba(15,23,42,.75);border:1px solid rgba(168,85,247,.25);padding:16px 20px;border-radius:16px;position:relative}
+.t-item::before{content:'';position:absolute;left:-27px;top:20px;width:12px;height:12px;background:#38bdf8;border-radius:50%;box-shadow:0 0 10px #38bdf8}
 .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.skill{background:#ffffff;border:1px solid #cbd5e1;padding:6px 13px;border-radius:8px;font-size:12px;font-weight:600;color:#334155}
-.proj{background:#ffffff;border:1px solid #c4b5fd;border-radius:20px;padding:24px;display:flex;gap:22px;align-items:center;flex-wrap:wrap;box-shadow:0 10px 25px rgba(124,58,237,.08)}
-.radar{width:95px;height:95px;border-radius:50%;border:2px solid #10b981;background:radial-gradient(circle,#d1fae5,#ecfdf5);position:relative;overflow:hidden;flex-shrink:0}
-.radar::before{content:'';position:absolute;top:50%;left:50%;width:50%;height:50%;background:linear-gradient(45deg,rgba(16,185,129,.75),transparent);transform-origin:0 0;animation:spin 2.5s linear infinite}
+.skill{background:rgba(56,189,248,.1);border:1px solid rgba(56,189,248,.3);padding:6px 13px;border-radius:8px;font-size:12px;color:#bae6fd}
+.proj{background:rgba(15,23,42,.85);border:1px solid rgba(56,189,248,.4);border-radius:20px;padding:22px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.radar{width:95px;height:95px;border-radius:50%;border:2px solid #22c55e;background:radial-gradient(circle,rgba(34,197,94,.2),#04120a);position:relative;overflow:hidden;flex-shrink:0}
+.radar::before{content:'';position:absolute;top:50%;left:50%;width:50%;height:50%;background:linear-gradient(45deg,rgba(34,197,94,.8),transparent);transform-origin:0 0;animation:spin 2.5s linear infinite}
 .target{position:absolute;width:8px;height:8px;background:#ef4444;border-radius:50%;top:28%;left:62%;animation:blink 1.2s infinite}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:15px}
-.g-item{background:#ffffff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;cursor:pointer;transition:.25s;box-shadow:0 4px 12px rgba(0,0,0,.04)}
-.g-item:hover{border-color:#7c3aed;transform:translateY(-4px)}
-.g-item img{width:100%;height:190px;object-fit:cover;display:block}
-.g-item span{display:block;padding:10px;font-size:13px;font-weight:600;text-align:center;color:#334155}
-.modal{display:none;position:fixed;inset:0;background:rgba(15,23,42,.92);z-index:999;justify-content:center;align-items:center;flex-direction:column;padding:16px}
-.modal img{max-width:94%;max-height:80vh;border-radius:12px;border:3px solid #ffffff}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.g-item{background:#0f172a;border:1px solid rgba(168,85,247,.25);border-radius:15px;overflow:hidden;cursor:pointer;transition:.25s}
+.g-item:hover{border-color:#38bdf8;transform:translateY(-4px)}
+.g-item img{width:100%;height:185px;object-fit:cover;display:block}
+.g-item span{display:block;padding:9px;font-size:13px;text-align:center;color:#cbd5e1}
+.modal{display:none;position:fixed;inset:0;background:rgba(3,7,18,.95);z-index:999;justify-content:center;align-items:center;flex-direction:column;padding:16px}
+.modal img{max-width:94%;max-height:80vh;border-radius:12px;border:2px solid #38bdf8}
 .modal b{position:absolute;top:16px;right:24px;color:#fff;font-size:36px;cursor:pointer}
-footer{text-align:center;padding:30px 15px;color:#64748b;font-size:13px;border-top:1px solid #e2e8f0;margin-top:50px;background:#ffffff}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+footer{text-align:center;padding:28px 15px;color:#94a3b8;font-size:13px;border-top:1px solid rgba(56,189,248,.15);margin-top:45px}
+@keyframes gridMove{to{background-position:40px 40px}}
+@keyframes floatUp{0%{transform:translateY(100vh) rotate(0deg);opacity:0}20%{opacity:.4}80%{opacity:.4}100%{transform:translateY(-10vh) rotate(360deg);opacity:0}}
 @keyframes spin{to{transform:rotate(360deg)}}
-@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
-@keyframes pulse{from{opacity:.6}to{opacity:1}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
 </style>
 </head>
 <body>
+<div class="bg-circuit"></div><div class="bg-grid"></div>
+<div class="floats">
+  <span style="left:8%;animation-delay:0s">{ }</span><span style="left:24%;animation-delay:3s">&lt;/&gt;</span>
+  <span style="left:48%;animation-delay:1.5s">0101</span><span style="left:72%;animation-delay:4s">&&</span><span style="left:88%;animation-delay:2s">int main()</span>
+</div>
 <header>
   <div class="logo">Tejashri<span>.</span></div>
-  <nav>
-    <a href="#journey">Journey</a><a href="#projects">Radar</a><a href="#sketches">Sketches</a><a href="#photography">Photos</a><a href="#contact">Contact</a>
-  </nav>
+  <nav><a href="#journey">Journey</a><a href="#projects">Radar</a><a href="#sketches">Sketches</a><a href="#photography">Photos</a><a href="#contact">Contact</a></nav>
 </header>
 <div class="container">
   <section class="hero">
     <div>
       <div class="pill"><span class="dot"></span> CSE Student @ TKIET, Warananagar</div>
-      <h1>Designing & Building with <span>Creativity & Code.</span></h1>
-      <p style="color:#475569;font-size:15px">Hi, I'm <strong>Tejashri Tatyasaheb Patil</strong> — Computer Science Engineering student passionate about UI/UX design, hardware prototyping, sketching, and nature photography.</p>
+      <h1>Building Future with <span>Code & Creativity.</span></h1>
+      <p style="color:#94a3b8;font-size:15px">Hi, I'm <strong>Tejashri Tatyasaheb Patil</strong> — Computer Science Engineering student passionate about web development, embedded hardware, sketching & photography.</p>
       <div class="btn-row">
-        <a href="#projects" class="btn btn-p">Explore My Work ↓</a>
+        <a href="#projects" class="btn btn-p">Explore Work ↓</a>
         <a href="https://github.com" target="_blank" class="btn btn-s">GitHub ↗</a>
       </div>
     </div>
-    <div class="laptop">
-      <div class="screen">
-        <div style="display:flex;gap:5px;margin-bottom:12px"><i style="width:8px;height:8px;border-radius:50%;background:#ef4444"></i><i style="width:8px;height:8px;border-radius:50%;background:#eab308"></i><i style="width:8px;height:8px;border-radius:50%;background:#22c55e"></i></div>
-        <div class="line" style="width:65%;background:#a855f7"></div>
-        <div class="line" style="width:85%;background:#0ea5e9"></div>
-        <div class="line" style="width:55%;background:#ec4899"></div>
-        <div style="margin-top:22px;font-size:11px;color:#7c3aed;font-family:'JetBrains Mono',monospace">&lt;Tejashri.Portfolio /&gt; ✨</div>
-      </div>
-      <div class="base"></div>
+    <div class="terminal">
+      <div class="t-bar"><i style="background:#ef4444"></i><i style="background:#eab308"></i><i style="background:#22c55e"></i><span style="font-size:11px;color:#94a3b8;margin-left:6px">tejashri@cse-tkiet:~</span></div>
+      <div class="t-body"><div id="termText"></div><span class="cursor"></span></div>
     </div>
   </section>
 
   <div class="sec" id="journey">01 / Academic Journey & Skills</div>
   <div class="timeline">
-    <div class="t-item"><strong>B.Tech in Computer Science Engineering (Pursuing)</strong><p style="color:#475569;font-size:14px">TKIET, Warananagar</p></div>
-    <div class="t-item"><strong>MHT-CET • 87.49 Percentile</strong><p style="color:#475569;font-size:14px">PCM Engineering Entrance</p></div>
-    <div class="t-item"><strong>HSC (12th Science) • 74.67%</strong><p style="color:#475569;font-size:14px">Higher Secondary Education</p></div>
-    <div class="t-item"><strong>SSC (10th) • 97.60%</strong><p style="color:#475569;font-size:14px">Hon. Babanraoji Shinde Vidyalaya, Akole Khurd</p></div>
+    <div class="t-item"><strong>B.Tech in Computer Science Engineering (Pursuing)</strong><p style="color:#94a3b8;font-size:14px">TKIET, Warananagar</p></div>
+    <div class="t-item"><strong>MHT-CET • 87.49 Percentile</strong><p style="color:#94a3b8;font-size:14px">PCM Engineering Entrance</p></div>
+    <div class="t-item"><strong>HSC (12th Science) • 74.67%</strong><p style="color:#94a3b8;font-size:14px">Higher Secondary Education</p></div>
+    <div class="t-item"><strong>SSC (10th) • 97.60%</strong><p style="color:#94a3b8;font-size:14px">Hon. Babanraoji Shinde Vidyalaya, Akole Khurd</p></div>
   </div>
   <div class="skills">
     <span class="skill">HTML5 & CSS3</span><span class="skill">C / C++</span><span class="skill">Arduino & Sensors</span>
@@ -99,25 +101,29 @@ footer{text-align:center;padding:30px 15px;color:#64748b;font-size:13px;border-t
   <div class="proj">
     <div class="radar"><div class="target"></div></div>
     <div style="flex:1">
-      <span class="pill" style="margin-bottom:6px">In Progress • Hardware + Code</span>
+      <span class="pill" style="margin-bottom:6px">Hardware + Code • In Progress</span>
       <h3>Ultrasonic Radar Detection System</h3>
-      <p style="color:#475569;font-size:14px;margin:4px 0">Arduino Uno + HC-SR04 Ultrasonic Sensor + Servo Motor scanning obstacles in real time.</p>
-      <p id="telemetry" style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#059669;font-weight:bold">Target Detected: Distance 42 cm | Angle 65°</p>
+      <p style="color:#94a3b8;font-size:14px;margin:4px 0">Arduino Uno + HC-SR04 Ultrasonic Sensor + Servo Motor scanning obstacles in real time.</p>
+      <p id="telemetry" style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#4ade80">Target Detected: Distance 42 cm | Angle 65°</p>
     </div>
   </div>
 
-  <div class="sec" id="sketches">03 / Sketchbook Gallery (Tap to Expand)</div>
+  <div class="sec" id="sketches">03 / Sketchbook Gallery (Tap Any Photo to Zoom)</div>
   <div class="gallery">
     <div class="g-item" onclick="openImg('sketch-01.webp','Sketch 01')"><img src="sketch-01.webp"><span>Sketch 01</span></div>
     <div class="g-item" onclick="openImg('sketch-02.webp','Sketch 02')"><img src="sketch-02.webp"><span>Sketch 02</span></div>
     <div class="g-item" onclick="openImg('sketch-03.webp','Sketch 03')"><img src="sketch-03.webp"><span>Sketch 03</span></div>
     <div class="g-item" onclick="openImg('sketch-04.webp','Sketch 04')"><img src="sketch-04.webp"><span>Sketch 04</span></div>
-    <div class="g-item" onclick="openImg('sketch-05.webp','Sketch 05')"><img src="sketch-05.webp"><span>Sketch 05</span></div>
+        <div class="g-item" onclick="openImg('sketch-05.webp','Sketch 05')"><img src="sketch-05.webp"><span>Sketch 05</span></div>
     <div class="g-item" onclick="openImg('sketch-06.webp','Sketch 06')"><img src="sketch-06.webp"><span>Sketch 06</span></div>
     <div class="g-item" onclick="openImg('sketch-07.webp','Sketch 07')"><img src="sketch-07.webp"><span>Sketch 07</span></div>
     <div class="g-item" onclick="openImg('sketch-08.webp','Sketch 08')"><img src="sketch-08.webp"><span>Sketch 08</span></div>
     <div class="g-item" onclick="openImg('sketch-09.webp','Sketch 09')"><img src="sketch-09.webp"><span>Sketch 09</span></div>
-      <div class="sec" id="photography">04 / Nature Photography (Tap to Expand)</div>
+    <div class="g-item" onclick="openImg('sketch-10.webp','Sketch 10')"><img src="sketch-10.webp"><span>Sketch 10</span></div>
+    <div class="g-item" onclick="openImg('sketch-11.jpg','Sketch 11')"><img src="sketch-11.jpg"><span>Sketch 11</span></div>
+  </div>
+
+  <div class="sec" id="photography">04 / Nature Photography (Tap Any Photo to Zoom)</div>
   <div class="gallery">
     <div class="g-item" onclick="openImg('photo-01.webp','Photography 01')"><img src="photo-01.webp"><span>Photography 01</span></div>
     <div class="g-item" onclick="openImg('photo-02.webp','Photography 02')"><img src="photo-02.webp"><span>Photography 02</span></div>
@@ -128,4 +134,27 @@ footer{text-align:center;padding:30px 15px;color:#64748b;font-size:13px;border-t
     <div class="g-item" onclick="openImg('photo-07.webp','Photography 07')"><img src="photo-07.webp"><span>Photography 07</span></div>
     <div class="g-item" onclick="openImg('photo-08.webp','Photography 08')"><img src="photo-08.webp"><span>Photography 08</span></div>
   </div>
-  
+
+  <div class="sec" id="contact">05 / Connect With Me</div>
+  <div class="t-item" style="text-align:center">
+    <h3>Let's Connect</h3>
+    <p style="color:#94a3b8;margin:6px 0 16px">ttpatil@gmail.com • @tejashri-coder</p>
+    <div class="btn-row" style="justify-content:center">
+      <button class="btn btn-p" id="copyBtn" onclick="copyMail()">Copy Email 📋</button>
+      <a href="https://github.com" target="_blank" class="btn btn-s">Visit GitHub ↗</a>
+    </div>
+  </div>
+</div>
+<footer>© 2026 Tejashri Tatyasaheb Patil • CSE Portfolio</footer>
+<div id="m" class="modal" onclick="this.style.display='none'"><b>&times;</b><img id="mi"><p id="mc" style="color:#fff;margin-top:12px"></p></div>
+<script>
+const lines=["$ whoami\n> Tejashri Tatyasaheb Patil (CSE)\n$ cat skills.txt\n> C/C++, HTML/CSS, Arduino, Art\n$ ./launch_portfolio.sh\n> Status: Ready & Live ✨"];
+let i=0,txt=lines[0];
+function type(){if(i<txt.length){document.getElementById('termText').innerHTML+=txt[i]==='\n'?'<br>':txt[i];i++;setTimeout(type,45)}}
+type();
+function openImg(s,t){document.getElementById('mi').src=s;document.getElementById('mc').innerText=t;document.getElementById('m').style.display='flex'}
+function copyMail(){navigator.clipboard.writeText('ttpatil@gmail.com');document.getElementById('copyBtn').innerText='Email Copied! ✓'}
+setInterval(()=>{const d=Math.floor(Math.random()*60)+20,a=Math.floor(Math.random()*140)+20;document.getElementById('telemetry').innerText=`Target Detected: Distance ${d} cm | Angle ${a}°`},2500);
+</script>
+</body>
+</html>
